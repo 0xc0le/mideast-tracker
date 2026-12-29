@@ -13,7 +13,7 @@ const D = /^20\d\d-\d\d-\d\d$/, ago = (n) => new Date(Date.now() - n * 864e5).to
 // IMF PortWatch. One row per day: [date, Hormuz ships, Hormuz tankers, Bab el-Mandeb ships]
 export const SHIPS = () => 'https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?' + new URLSearchParams({ where: `portid IN ('chokepoint4','chokepoint6') AND date>=DATE '${ago(395)}'`, outFields: 'date,portid,portname,n_total,n_tanker', orderByFields: 'date DESC', resultRecordCount: 1000, returnGeometry: false, f: 'json' });
 export function parseShips(j, now = Date.now()) {
-  if (!Array.isArray(j?.features)) throw new Error('Unexpected reply from PortWatch');
+  if (!Array.isArray(j?.features)) throw new Error(`Unexpected reply from PortWatch: ${j?.error?.code ?? ''} ${j?.error?.message ?? ''} ${(j?.error?.details || []).join(' ')}`.trim());
   const by = new Map(), n = (v) => Number.isInteger(v) && v >= 0 && v < 1000 ? v : null;
   for (const { attributes: a } of j.features) {
     if (!D.test(a?.date) || Date.parse(a.date) > now) continue;
@@ -61,7 +61,10 @@ async function save(name, make) {
   await fs.mkdir(DIR, { recursive: true }); await fs.writeFile(file, JSON.stringify(out) + '\n');
 }
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
-  await save('ships', async () => ({ rows: parseShips(await (await fetchOk(SHIPS())).json()) }));
+  await save('ships', async () => {
+    for (let i = 1; ; i++) try { return { rows: parseShips(await (await fetchOk(SHIPS())).json()) }; }       // this service sometimes answers with a passing error
+    catch (e) { if (i === 4) throw e; console.log(`ships, try ${i}: ${e.message}`); await new Promise((ok) => setTimeout(ok, i * 8000)); }
+  });
   await save('oil', async () => ({ rows: parseOil(await (await fetchOk(`https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILBRENTEU&cosd=${ago(60)}`)).text()) }));
   await save('markets', async () => ({ markets: pickMarkets(await Promise.all(['iran', 'israel', 'houthi'].map(async (q) => (await fetchOk(`https://gamma-api.polymarket.com/public-search?q=${q}&events_status=active&limit_per_type=40`)).json()))) }));
 }
