@@ -1,0 +1,78 @@
+{
+  "_help": "The headline (level, summary, url) is only about Iran against the US and Israel. Each front has its own level. calm: a ceasefire or quiet, no attacks in the past 7 days. tense: threats, build-up or isolated incidents, but no confirmed attack between the two sides in the past 7 days. attacks: limited or occasional attacks in the past 7 days, including at sea or on bases. war: for the headline, US or Israeli strikes on Iranian territory or Iranian strikes on Israel in the past 7 days; for a front, sustained strikes or ground fighting by both sides. checked is when all levels were last confirmed (UTC).",
+  "checked": "2026-12-29T20:10:00Z",
+  "level": "attacks",
+  "summary": "No strike on Iranian territory or on Israel has been reported in the past week, but attacks at sea continue. The June deal to end the war has stalled and the US blockade of Iran’s ports remains.",
+  "url": "https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait/?id=139085063",
+  "fronts": [
+    {
+      "id": "hormuz",
+      "name": "Strait of Hormuz",
+      "level": "attacks",
+      "summary": "Ships are being hit almost daily. Two were struck near Oman on Dec 28, killing a sailor, and the US destroyed an Iranian sea drone it suspected of laying mines.",
+      "url": "https://gulfnews.com/uae/usisrael-iran-war-9-things-uae-residents-need-to-know-today-dec-29-2026-1.500799113"
+    },
+    {
+      "id": "lebanon",
+      "name": "Israel and Hezbollah",
+      "level": "attacks",
+      "summary": "Israel killed Hezbollah’s military chief near Beirut on Dec 26, its first strike in that area since the June ceasefire. It struck eastern Lebanon the next day.",
+      "url": "https://www.timesofisrael.com/day-after-killing-hezbollah-military-chief-idf-carries-out-wave-of-strikes-in-east-lebanon/"
+    },
+    {
+      "id": "yemen",
+      "name": "Yemen and Saudi Arabia",
+      "level": "war",
+      "summary": "The Saudi-led coalition and the Iran-backed Houthis are trading strikes. The Houthis hit a power station in Jeddah on Dec 27 and blame Saudi Arabia for a deadly strike on Mokha.",
+      "url": "https://www.usnews.com/news/world/articles/2026-12-28/houthi-run-saba-says-more-than-10-killed-in-reported-saudi-strike-on-yemens-mocha"
+    },
+    {
+      "id": "gaza",
+      "name": "Gaza",
+      "level": "attacks",
+      "summary": "A ceasefire has been in place since October 2025, but people are still being killed. Gaza’s Health Ministry counts 1,851 Palestinian deaths since it began.",
+      "url": "https://www.wsls.com/news/world/2026/12/29/10-year-old-palestinian-girl-killed-by-gunfire-in-gaza-and-other-mideast-news/"
+    },
+    {
+      "id": "iraq",
+      "name": "Iraq",
+      "level": "tense",
+      "summary": "The government is breaking up units tied to Iran-backed militias. One of them, Kataib Hezbollah, has told Baghdad residents to move away from the US embassy.",
+      "url": "https://english.alarabiya.net/News/middle-east/2026/12/29/iraq-pm-orders-dismantling-of-iranbacked-brigade"
+    },
+    {
+      "id": "gulf",
+      "name": "Gulf states",
+      "level": "attacks",
+      "summary": "Kuwait says drones launched from Iraq attacked it on Dec 24. Kataib Hezbollah says it was targeting a US base there.",
+      "url": "https://www.arabnews.com/middle-east/drone-attacks-on-kuwait-were-launched-from-iraq-says-foreign-ministry-3017771"
+    }
+  ],
+  "advisories": {
+    "checked": "2026-12-29T15:02:00Z",
+    "url": "https://travel.state.gov/en/international-travel/travel-advisories.html",
+    "levels": {
+      "4": [
+        "Gaza",
+        "Iran",
+        "Iraq",
+        "Lebanon",
+        "Syria",
+        "Yemen"
+      ],
+      "3": [
+        "Bahrain",
+        "Israel",
+        "Jordan",
+        "Kuwait",
+        "Oman",
+        "Qatar",
+        "Saudi Arabia",
+        "United Arab Emirates"
+      ],
+      "2": [
+        "Egypt"
+      ]
+    }
+  }
+}
