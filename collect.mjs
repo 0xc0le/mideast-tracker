@@ -1,4 +1,4 @@
-// Collects Middle East data: ships through Hormuz and Bab el-Mandeb, the Brent oil price and betting odds. No keys and no cost.
+// Collects Middle East data: ships through Hormuz and Bab el-Mandeb, the Brent oil price and betting odds. No keys and no cost. Started hourly by the cuba-planes Worker on Cloudflare, with the GitHub timer as a backup.
 import fs from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 
