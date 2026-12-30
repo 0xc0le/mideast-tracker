@@ -1,0 +1,102 @@
+{
+ "checked": "2026-12-30T01:05:28.861Z",
+ "published": "2026-12-30T01:04:02.000Z",
+ "places": {
+  "United Arab Emirates": {
+   "level": 3,
+   "issued": "2026-12-21",
+   "reason": "Terrorism and armed conflict",
+   "staff": "none found"
+  },
+  "Oman": {
+   "level": 3,
+   "issued": "2026-12-11",
+   "reason": "Armed conflict and terrorism",
+   "staff": "none found"
+  },
+  "Egypt": {
+   "level": 2,
+   "issued": "2026-11-24",
+   "reason": "Terrorism, crime, and health, landmines, and limited medical infrastructure in rural areas",
+   "staff": "none found"
+  },
+  "Iran": {
+   "level": 4,
+   "issued": "2026-10-23",
+   "reason": "Terrorism, unrest, kidnapping, arbitrary arrest of U.S. citizens, and wrongful detention",
+   "staff": "none found"
+  },
+  "Syria": {
+   "level": 4,
+   "issued": "2026-10-23",
+   "reason": "Terrorism, unrest, kidnapping, hostage taking, crime, and armed conflict",
+   "staff": "none found"
+  },
+  "Yemen": {
+   "level": 4,
+   "issued": "2026-10-23",
+   "reason": "Terrorism, unrest, crime, health risks, kidnapping, and landmines",
+   "staff": "none found"
+  },
+  "Bahrain": {
+   "level": 3,
+   "issued": "2026-10-23",
+   "reason": "Terrorism and armed conflict",
+   "staff": "none found"
+  },
+  "Jordan": {
+   "level": 3,
+   "issued": "2026-10-23",
+   "reason": "Terrorism and armed conflict",
+   "staff": "none found"
+  },
+  "Lebanon": {
+   "level": 4,
+   "issued": "2026-10-23",
+   "reason": "Crime, terrorism, unrest, kidnapping, landmines, and armed conflict",
+   "staff": "none found"
+  },
+  "Saudi Arabia": {
+   "level": 3,
+   "issued": "2026-10-23",
+   "reason": "Drone and missile targeting of American interests by Iran and the Iranian-supported Houthis, armed conflict, terrorism, exit bans, and local laws regarding social media activity",
+   "staff": "ordered departure"
+  },
+  "Kuwait": {
+   "level": 3,
+   "issued": "2026-10-23",
+   "reason": "Threat of armed conflict, landmines, and crime",
+   "staff": "none found"
+  },
+  "Iraq": {
+   "level": 4,
+   "issued": "2026-10-23",
+   "reason": "Terrorism, kidnapping, armed conflict, crime, health risks, and the U.S. government’s limited ability to provide emergency services to U.S. citizens in Iraq",
+   "staff": "none found"
+  },
+  "Qatar": {
+   "level": 3,
+   "issued": "2026-10-23",
+   "reason": "Armed conflict",
+   "staff": "none found"
+  },
+  "Israel": {
+   "level": 3,
+   "issued": "2026-10-23",
+   "reason": "Terrorism and unrest",
+   "staff": "none found"
+  },
+  "Gaza": {
+   "level": 4,
+   "issued": "2026-08-26",
+   "reason": "Terrorism, unrest, and limited health infrastructure",
+   "staff": "none found"
+  },
+  "West Bank": {
+   "level": 3,
+   "issued": "2026-08-26",
+   "reason": "Terrorism and unrest",
+   "staff": "none found"
+  }
+ }
+}
