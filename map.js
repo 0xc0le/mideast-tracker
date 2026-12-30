@@ -7,7 +7,7 @@ const PLACES = [['Iran', 54.5, 32.8, 99], ['Saudi Arabia', 44.5, 24.3, 99], ['Ir
   ['Tehran', 51.39, 35.69, 99, 'e'], ['Tel Aviv', 34.78, 32.08, 40, 'e'], ['Jerusalem', 35.21, 31.77, 9, 'e'], ['Beirut', 35.5, 33.89, 14, 'w'], ['Gaza City', 34.46, 31.5, 9, 'w'], ['Baghdad', 44.37, 33.31, 40, 'w'], ['Riyadh', 46.72, 24.71, 24, 'e'], ['Sanaa', 44.21, 15.35, 40, 'w'], ['Damascus', 36.29, 33.51, 14, 'e'], ['Isfahan', 51.68, 32.65, 24, 'e'], ['Bandar Abbas', 56.27, 27.18, 24, 'w'], ['Dubai', 55.27, 25.2, 14, 'w'], ['Doha', 51.53, 25.29, 9, 'e'], ['Basra', 47.78, 30.51, 14, 'w'], ['Jeddah', 39.19, 21.54, 24, 'e'], ['Aden', 45.04, 12.79, 24, 'e'], ['Hodeidah', 42.95, 14.8, 14, 'w'], ['Bushehr', 50.84, 28.97, 14, 'e'], ['Tabriz', 46.3, 38.08, 24, 'e']];
 // Where each front's number sits: beside the area, so it doesn't cover the attack markers.
 const SPOT = { hormuz: [59, 25], lebanon: [33.6, 34.3], yemen: [43.4, 18.6], gaza: [32.7, 32.1], iraq: [44.6, 35], gulf: [49.7, 27.6] };
-const dark = (c) => c === '--warning';
+const dark = (c) => /warning|serious/.test(c);
 
 export function setupMap(M) {
   if (!M?.land) return null;

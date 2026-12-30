@@ -5,7 +5,7 @@ export const day = (d, o = { month: 'short', day: 'numeric' }) => new Date(d + '
 // Data is read straight from the repo, so hourly updates show without republishing the site. The copy on the site is the fallback.
 export const DATA = ['https://raw.githubusercontent.com/0xc0le/mideast-tracker/main/', new URL('./', import.meta.url).href];
 export const LEVEL = {
-  calm: ['No active fighting', '--good', 'ok'], tense: ['Tense', '--warning', 'down'], attacks: ['Limited attacks', '--serious', 'down'], war: ['Open conflict', '--critical', 'stop'],
+  calm: ['No active fighting', '--good', 'ok'], tense: ['Tense', '--warning', 'alert'], attacks: ['Limited attacks', '--serious', 'alert'], war: ['Open conflict', '--critical', 'stop'],
 };
 export const stale = (s, now = Date.now()) => !(now - Date.parse(s.checked) < 14 * H);
 export function status(s, now = Date.now()) {

@@ -2,8 +2,8 @@ import { DATA, H, LEVEL, time, day, status, stale, latest } from './status.js';
 import { setupMap } from './map.js';
 const $ = (id) => document.getElementById(id), esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
 const link = (u, t) => /^https:/.test(u || '') ? `<a href="${esc(u)}">${t}</a>` : '';
-const PATH = { ok: 'M7 12.5l3.4 3.4L17 9', down: 'M12 7v10M7.5 12.5L12 17l4.5-4.5', stop: 'M8 8l8 8M16 8l-8 8', q: 'M7 12h10' };
-const icon = (k, c) => `<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="var(${c})"/><path d="${PATH[k]}" fill="none" stroke="${c === '--warning' ? '#0b0b0b' : '#fff'}" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+const PATH = { ok: 'M7 12.5l3.4 3.4L17 9', down: 'M12 7v10M7.5 12.5L12 17l4.5-4.5', stop: 'M8 8l8 8M16 8l-8 8', alert: 'M12 6.5v6.5M12 17.2v.01', q: 'M7 12h10' };
+const icon = (k, c) => `<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="var(${c})"/><path d="${PATH[k]}" fill="none" stroke="${/warning|serious/.test(c) ? '#0b0b0b' : '#fff'}" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
 $('theme').onclick = () => {
   const el = document.documentElement, dark = el.dataset.theme ? el.dataset.theme === 'dark' : matchMedia('(prefers-color-scheme:dark)').matches;
   el.dataset.theme = dark ? 'light' : 'dark'; try { localStorage.setItem('theme', el.dataset.theme); } catch {}
@@ -22,7 +22,7 @@ function head() {
   const old = !S || stale(S); $('fronts').hidden = !S?.fronts?.length;
   $('frontlist').innerHTML = (S?.fronts || []).map((f) => { const L = old ? ['Not checked recently', '--ink2', 'q'] : LEVEL[f.level] || ['Unknown', '--ink2', 'q']; return `<li><div class="fh"><b>${esc(f.name)}</b><span class="pill">${icon(L[2], L[1])}${L[0]}</span></div><p>${esc(f.summary)} ${link(f.url, 'Source')}</p></li>`; }).join('');
   const a = S?.advisories; $('travel').hidden = !a; if (!a) return;
-  const N = { 1: ['Exercise normal precautions', '--good', 'ok'], 2: ['Exercise increased caution', '--warning', 'down'], 3: ['Reconsider travel', '--serious', 'down'], 4: ['Do not travel', '--critical', 'stop'] };
+  const N = { 1: ['Exercise normal precautions', '--good', 'ok'], 2: ['Exercise increased caution', '--warning', 'alert'], 3: ['Reconsider travel', '--serious', 'alert'], 4: ['Do not travel', '--critical', 'stop'] };
   $('adv').innerHTML = [4, 3, 2, 1].filter((l) => a.levels[l]?.length).map((l) => `<p class="adv">${icon(N[l][2], N[l][1])}<b>Level ${l} of 4: ${N[l][0]}</b></p><p class="where">${a.levels[l].map(esc).join(', ')}</p>`).join('') + `<p class="sub">Checked ${time(a.checked)} ET. ${link(a.url, 'State Department')}</p>`;
 }
 // Average of the days that have a count among the 7 ending at row i.
@@ -59,7 +59,8 @@ function chart() {
 function rest() {
   $('timeline').hidden = !E?.length;
   const K = { military: 'Military', maritime: 'At sea', diplomacy: 'Diplomacy', nuclear: 'Nuclear', flights: 'Flights', politics: 'Politics' };
-  if (E?.length) $('tl').innerHTML = latest(E).slice(0, 20).map((e) => `<li><time datetime="${esc(e.time || e.date)}">${day(e.date)}${e.time ? `<small>${time(e.time, { hour: 'numeric', minute: '2-digit' })} ET</small>` : ''}</time><div><b>${esc(e.label)}</b><br><span class="about">${esc(e.detail)}</span><br><span class="about meta">${K[e.kind] || 'Other'} · ${e.basis === 'official' ? 'Officially confirmed' : 'Reported by news media'} · ${link(e.url, 'Source')}</span></div></li>`).join('');
+  const row = (e) => `<li><time datetime="${esc(e.time || e.date)}">${day(e.date)}${e.time ? `<small>${time(e.time, { hour: 'numeric', minute: '2-digit' })} ET</small>` : ''}</time><div><b>${esc(e.label)}</b><br><span class="about">${esc(e.detail)}</span><br><span class="about meta">${K[e.kind] || 'Other'} · ${e.basis === 'official' ? 'Officially confirmed' : 'Reported by news media'} <span class="nb">· ${link(e.url, 'Source')}</span></span></div></li>`;
+  if (E?.length) { const all = latest(E); $('tl').innerHTML = all.slice(0, 7).map(row).join(''); $('tlmore').hidden = all.length < 8; $('tlold').innerHTML = all.slice(7, 60).map(row).join(''); }
   const L = (M?.markets || []).filter((m) => !m.end || Date.parse(m.end) > Date.now()); $('odds').hidden = !M?.checked; if (!M?.checked) return;
   const pct = (p) => p < .01 ? '<1%' : p > .99 ? '>99%' : `${+(p * 100).toFixed(p < .1 ? 1 : 0)}%`, chg = (w) => { const d = w == null ? null : Math.round(w * 100); return d == null ? '' : d ? `${d > 0 ? 'Up' : 'Down'} ${Math.abs(d)} ${Math.abs(d) === 1 ? 'pt' : 'pts'}, 7 days` : 'Flat, 7 days'; };
   $('oddslist').innerHTML = L.map((m) => `<li><div><b>${esc(m.question.replace(/\?+$/, '?'))}</b><span>${m.end ? `Closes ${time(m.end, { month: 'short', day: 'numeric', year: 'numeric' })}. ` : ''}$${m.volume >= 1e6 ? (m.volume / 1e6).toFixed(1) + ' million' : Math.round(m.volume / 1e3) + 'K'} traded.</span></div><div class="p"><b>${esc(pct(m.p))}</b><span>${chg(m.week)}</span></div></li>`).join('') || '<li>No large betting market on this is open right now.</li>';
