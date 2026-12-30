@@ -1,6 +1,6 @@
 {
   "_help": "The headline (level, summary, url) is only about Iran against the US and Israel. Each front has its own level. calm: a ceasefire or quiet, no attacks in the past 7 days. tense: threats, build-up or isolated incidents, but no confirmed attack between the two sides in the past 7 days. attacks: limited or occasional attacks in the past 7 days, including at sea or on bases. war: for the headline, US or Israeli strikes on Iranian territory or Iranian strikes on Israel in the past 7 days; for a front, sustained strikes or ground fighting by both sides. checked is when all levels were last confirmed (UTC).",
-  "checked": "2026-12-30T10:37:00Z",
+  "checked": "2026-12-30T18:37:00Z",
   "level": "attacks",
   "summary": "No strike on Iranian territory or on Israel has been reported in the past week, but attacks at sea continue. The June deal to end the war has stalled and the US blockade of Iran’s ports remains.",
   "url": "https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait/?id=139085063",
@@ -16,15 +16,15 @@
       "id": "lebanon",
       "name": "Israel and Hezbollah",
       "level": "attacks",
-      "summary": "Israel killed Hezbollah’s military chief near Beirut on Dec 26, its first strike in that area since the June ceasefire. It struck eastern Lebanon the next day.",
-      "url": "https://www.timesofisrael.com/day-after-killing-hezbollah-military-chief-idf-carries-out-wave-of-strikes-in-east-lebanon/"
+      "summary": "Israel said on Dec 30 it hit a Hezbollah weapons shipment on a bus near Tripoli, a rare strike in the north. On Dec 26 it killed Hezbollah’s military chief near Beirut. The June ceasefire is under strain.",
+      "url": "https://www.thenationalnews.com/news/mena/2026/12/30/israel-strikes-hezbollah-weapons-shipment-in-rare-attack-on-north-lebanon/"
     },
     {
       "id": "yemen",
       "name": "Yemen and Saudi Arabia",
       "level": "war",
-      "summary": "The Saudi-led coalition and the Iran-backed Houthis are trading attacks. On Dec 30 the coalition said it shot down two Houthi drones and two cruise missiles fired at Saudi Arabia, and vowed to respond.",
-      "url": "https://english.aawsat.com/gulf/5358396-coalition-destroys-houthi-drones-missiles-fired-saudi-arabia-vows-retaliation"
+      "summary": "The Saudi-led coalition and the Iran-backed Houthis are trading attacks. The Houthi-run health ministry says Saudi airstrikes killed 12 people in Al Dalea on Dec 30 and 37 in Mokha on Dec 28.",
+      "url": "https://whbl.com/2026/12/30/saudi-airstrike-kills-12-people-in-yemen-houthi-health-ministry-says/"
     },
     {
       "id": "gaza",
