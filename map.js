@@ -1,5 +1,6 @@
 // The regional map: numbered fronts and recent attack sites. Drag, pinch or use the buttons; tap a marker for details.
-import { day, LEVEL, stale } from './status.js';
+import { day, time, LEVEL, stale } from './status.js';
+import { about, follow, glyph, role, summary } from './planes.js';
 const $ = (id) => document.getElementById(id), esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
 const LIMIT = [22, 9, 68, 44], FLAT = Math.cos(26 * Math.PI / 180);
 // name, lon, lat, widest view (degrees across) that still shows it, side of the point for the text (none: a country name without a dot)
@@ -13,7 +14,7 @@ export function setupMap(M) {
   if (!M?.land) return null;
   const pane = $('map'), tip = $('tip'), under = document.createElement('div'), vec = document.createElement('div'); vec.className = 'vec'; pane.append(under, vec);
   const sat = window.satellite(under, LIMIT, { day: 15, night: 27 });   // passes over the region are at about 10:00 and 22:30 UTC
-  let V, fronts = [], hits = [], tips = [], old = false;
+  let V, fronts = [], hits = [], tips = [], old = false, planes = [];
   const shape = () => { const W = Math.max(300, pane.clientWidth || 340); return [W, Math.round(Math.min(W * .98, 620))]; };
   const home = () => { const [W, h] = shape(); return { x: 46.4, y: 25.2, w: Math.max(33, 26.5 / (h / W * FLAT)) }; };
   const fit = () => { const [W, h] = shape(), r = h / W * FLAT; V.w = Math.max(2.5, Math.min(V.w, LIMIT[2] - LIMIT[0], (LIMIT[3] - LIMIT[1]) / r)); V.x = Math.max(LIMIT[0] + V.w / 2, Math.min(LIMIT[2] - V.w / 2, V.x)); V.y = Math.max(LIMIT[1] + V.w * r / 2, Math.min(LIMIT[3] - V.w * r / 2, V.y)); };
@@ -22,12 +23,19 @@ export function setupMap(M) {
     V ||= home(); fit(); const [W, h] = shape(), k = W / V.w, ky = k / FLAT, x0 = V.x - V.w / 2, x1 = V.x + V.w / 2, y0 = V.y - h / ky / 2, y1 = V.y + h / ky / 2;
     const X = (x) => +((x - x0) * k).toFixed(1), Y = (y) => +((y1 - y) * ky).toFixed(1), inside = (x, y) => x > x0 && x < x1 && y > y0 && y < y1;
     pane.classList.toggle('photo', sat.on); sat.place({ x0, x1, y0, y1, W, h }, !moving); tips = [];
-    let s = `<svg viewBox="0 0 ${W} ${h}" role="img" aria-label="Map of the Middle East with numbered fronts and recent attacks. Both are described in the lists on this page.">` +
+    let s = `<svg viewBox="0 0 ${W} ${h}" role="img" aria-label="Map of the Middle East with numbered fronts, recent attacks and military aircraft. Fronts and attacks are described in the lists on this page.">` +
       `<path d="${M.land.map((r) => 'M' + r.map(([x, y]) => `${X(x)} ${Y(y)}`).join('L') + 'Z').join('')}" fill="${sat.on ? 'none' : 'var(--land)'}" stroke="${sat.on ? 'rgba(255,255,255,.55)' : 'var(--edge)'}" stroke-width="1" stroke-linejoin="round"/>`;
     const across = V.w * Math.min(1, 640 / W) * (W < 480 ? 1.15 : 1);
     for (const [n, x, y, widest, side] of PLACES) if (across <= widest && inside(x, y) && X(x) > 24 && X(x) < W - 24 && Y(y) > 14) {
       const e = side === 'e' ? X(x) < W - 80 : X(x) < 80;
       s += side ? `<circle cx="${X(x)}" cy="${Y(y)}" r="2.5" fill="var(--ink)" pointer-events="none"/><text class="lab" x="${X(x) + (e ? 6 : -6)}" y="${Y(y) + 4}" text-anchor="${e ? 'start' : 'end'}">${n}</text>` : `<text class="lab land" x="${X(x)}" y="${Y(y)}" text-anchor="middle">${n}</text>`;
+    }
+    const box = [], size = Math.max(.62, Math.min(1, .62 + (33 - V.w) / 40));
+    for (const p of $('mil').checked ? planes : []) if (inside(p.lon, p.lat)) {
+      const i = tips.push(about(p)) - 1, x = X(p.lon), y = Y(p.lat), r = role(p.type)?.[0];
+      // Tankers and surveillance planes get a name where there is room for it.
+      const name = (W >= 480 || V.w < 20) && ['Tanker', 'Surveillance'].includes(r) && x < W - 90 && !box.some(([a, b]) => Math.abs(a - x) < 84 && Math.abs(b - y) < 15) && (box.push([x, y]), r);
+      s += `<g class="z" data-i="${i}" transform="translate(${x} ${y})"><circle r="14" fill="transparent"/>${glyph(p, size.toFixed(2))}${name ? `<text class="lab ml" x="${(12 * size + 3).toFixed(0)}" y="4">${name}</text>` : ''}</g>`;
     }
     for (const e of hits) if (inside(e.lon, e.lat)) {
       const i = tips.push(`<b>${esc(e.label)}</b><br>${day(e.date)}. ${esc(e.place)}`) - 1;
@@ -66,6 +74,11 @@ export function setupMap(M) {
   addEventListener('scroll', () => { tip.hidden = true; }, { passive: true });
   $('zin').onclick = () => zoom(.6); $('zout').onclick = () => zoom(1 / .6); $('zhome').onclick = () => { V = home(); draw(); };
   window.satelliteControls(sat, () => draw());
+  const load = follow(() => $('mil').checked, (list, at) => {
+    planes = list || []; $('milnow').textContent = list ? `${summary(list)} Positions from ${time(at)} ET.` : 'Live plane positions are unavailable right now. The page keeps trying.';
+    if (!touch.size) draw();
+  });
+  $('mil').onchange = () => { $('milnow').hidden = $('milkey').hidden = !$('mil').checked; tip.hidden = true; draw(); load(); };
   let w = 0; new ResizeObserver(() => { const n = pane.clientWidth; if (n && n !== w) { w = n; draw(); } }).observe(pane);
 
   return { show(s, events) {

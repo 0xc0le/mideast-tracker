@@ -55,3 +55,5 @@ main>.sub{padding-bottom:28px}
 .map .land{font-weight:650;font-size:13px}.map .hit circle,.map .hit path{fill:none;stroke:var(--ink);stroke-width:2}.map .hit>circle:first-child{fill:transparent;stroke:none}.map .hit .halo *{stroke:var(--sea);stroke-width:5}
 .legend .num{width:18px;height:18px;border-radius:50%;background:var(--ink2);color:var(--surface);font-size:12px;font-style:normal;font-weight:650;line-height:18px;text-align:center}.legend svg{width:18px;height:18px;vertical-align:-4px;margin-right:6px;fill:none;stroke:var(--ink);stroke-width:2}.legend.key{margin-top:18px}.key i{width:16px;height:3px;border-radius:2px;vertical-align:middle}
 .where{margin:0 0 12px 28px;font-size:15px}
+:root{--mil:#007a5c}@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--mil:#2fd6a6}}:root[data-theme=dark]{--mil:#2fd6a6}.map.photo.photo{--mil:#4dffc3}
+.map .ac{stroke:var(--edge);stroke-width:1.4px;vector-effect:non-scaling-stroke;paint-order:stroke;stroke-linejoin:round}.map.photo .ac{stroke:#0b1722}.map .ml{font-size:11px;fill:var(--mil);font-weight:600}.legend svg.pl{fill:var(--mil);stroke:none}.milnow{margin:8px 0 6px;font-size:15px;max-width:62ch}
