@@ -78,7 +78,8 @@ export function setupMap(M) {
     planes = list || []; $('milnow').textContent = list ? `${summary(list)} Positions from ${time(at)} ET.` : 'Live plane positions are unavailable right now. The page keeps trying.';
     if (!touch.size) draw();
   });
-  $('mil').onchange = () => { $('milnow').hidden = $('milkey').hidden = !$('mil').checked; tip.hidden = true; draw(); load(); };
+  const keys = () => { $('milnow').hidden = $('milkey').hidden = !$('mil').checked; };
+  keys(); $('mil').onchange = () => { keys(); tip.hidden = true; draw(); load(); };
   let w = 0; new ResizeObserver(() => { const n = pane.clientWidth; if (n && n !== w) { w = n; draw(); } }).observe(pane);
 
   return { show(s, events) {
