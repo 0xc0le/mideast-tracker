@@ -2,9 +2,9 @@
 const RELAY = 'https://cuba-planes.everettcc10925.workers.dev/?area=mideast';
 // What an aircraft is for, from its type code. Codes not listed here are shown as plain military aircraft.
 const ROLES = [
-  ['Tanker', 'tankers', /^(K35|K46|KC|DC10$|A332$|A339$)/], ['Surveillance', 'surveillance planes', /^(E3|E7|E737|E8|E2|R135|P8|P3|U2|Q4|HRON|GLF|GL|SB20|EP3|E6)/],
+  ['Tanker', 'tankers', /^(K35|K46|KC|DC10$|A332$|A339$)/], ['Surveillance', 'surveillance planes', /^(E3|E7|E737|E8|E2|R135|P8|P3|U2|Q4|GLF|GL|SB20|EP3|E6)/],
   ['Transport', 'transports', /^(C17|C5|C30J|C130|C30|A400|IL76|C160|C27|CN35|C295|A124|AN|B74|B75|B73|C40|K39)/], ['Helicopter', 'helicopters', /^(H\d|UH|AH|CH|MH|EC|AS|A139|A149|A169|NH90|S6|S7|S92|MI|V22)/],
-  ['Fighter', 'fighters', /^(F\d|FA|EUFI|RFAL|TOR|A10|MIR|HAWK|SU|MG|J)/], ['Bomber', 'bombers', /^(B1$|B2$|B52|B21)/], ['Drone', 'drones', /^(Q\d|MQ|RQ)/]];
+  ['Fighter', 'fighters', /^(F\d|FA|EUFI|RFAL|TOR|A10|MIR|HAWK|SU|MG|J)/], ['Bomber', 'bombers', /^(B1$|B2$|B52|B21)/], ['Drone', 'drones', /^(Q\d|MQ|RQ|BTB|TB2|TB3|AKIN|ANKA|HERM|HRON)/]];
 export const role = (t) => ROLES.find((r) => r[2].test(t || ''));
 export const summary = (L) => {
   const n = L.length, by = ROLES.map(([one, many, re]) => { const c = L.filter((p) => role(p.type)?.[0] === one).length; return c && `${c} ${c === 1 ? many.replace(/s$/, '') : many}`; }).filter(Boolean);
