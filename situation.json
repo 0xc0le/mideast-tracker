@@ -1,6 +1,6 @@
 {
   "_help": "The headline (level, summary, url) is only about Iran against the US and Israel. Each front has its own level. calm: a ceasefire or quiet, no attacks in the past 7 days. tense: threats, build-up or isolated incidents, but no confirmed attack between the two sides in the past 7 days. attacks: limited or occasional attacks in the past 7 days, including at sea or on bases. war: for the headline, US or Israeli strikes on Iranian territory or Iranian strikes on Israel in the past 7 days; for a front, sustained strikes or ground fighting by both sides. checked is when all levels were last confirmed (UTC).",
-  "checked": "2026-12-29T20:10:00Z",
+  "checked": "2026-12-30T02:37:00Z",
   "level": "attacks",
   "summary": "No strike on Iranian territory or on Israel has been reported in the past week, but attacks at sea continue. The June deal to end the war has stalled and the US blockade of Iran’s ports remains.",
   "url": "https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait/?id=139085063",
@@ -23,8 +23,8 @@
       "id": "yemen",
       "name": "Yemen and Saudi Arabia",
       "level": "war",
-      "summary": "The Saudi-led coalition and the Iran-backed Houthis are trading strikes. The Houthis hit a power station in Jeddah on Dec 27 and blame Saudi Arabia for a deadly strike on Mokha.",
-      "url": "https://www.usnews.com/news/world/articles/2026-12-28/houthi-run-saba-says-more-than-10-killed-in-reported-saudi-strike-on-yemens-mocha"
+      "summary": "The Saudi-led coalition and the Iran-backed Houthis are trading strikes. On Dec 29 the Houthis claimed new attacks on Saudi energy sites and told ships to leave seven Red Sea ports.",
+      "url": "https://www.usnews.com/news/world/articles/2026-12-29/yemens-houthis-say-they-attacked-energy-facilities-across-saudi-arabia"
     },
     {
       "id": "gaza",
