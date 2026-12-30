@@ -1,5 +1,6 @@
 // Collects Middle East data: ships through Hormuz and Bab el-Mandeb, the Brent oil price and betting odds. No keys and no cost. Started hourly by the cuba-planes Worker on Cloudflare, with the GitHub timer as a backup.
 import fs from 'node:fs/promises';
+import { collectTravel } from './travel.mjs';
 import { fileURLToPath } from 'node:url';
 
 const DIR = process.env.DATA_DIR || fileURLToPath(new URL('./data', import.meta.url)), AGENT = 'mideast-tracker (https://github.com/0xc0le/mideast-tracker)';
@@ -67,4 +68,7 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
   });
   await save('oil', async () => ({ rows: parseOil(await (await fetchOk(`https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILBRENTEU&cosd=${ago(60)}`)).text()) }));
   await save('markets', async () => ({ markets: pickMarkets(await Promise.all(['iran', 'israel', 'houthi'].map(async (q) => (await fetchOk(`https://gamma-api.polymarket.com/public-search?q=${q}&events_status=active&limit_per_type=40`)).json()))) }));
+  const same = ['Bahrain', 'Egypt', 'Gaza', 'Iran', 'Iraq', 'Israel', 'Jordan', 'Kuwait', 'Lebanon', 'Oman', 'Qatar', 'Saudi Arabia', 'Syria', 'United Arab Emirates', 'Yemen'];
+  const old = await fs.readFile(`${DIR}/travel.json`, 'utf8').then(JSON.parse).catch(() => ({})), { out, bad } = await collectTravel(old, { places: { ...Object.fromEntries(same.map((n) => [n, n])), 'The West Bank': 'West Bank' }, agent: AGENT });
+  await fs.writeFile(`${DIR}/travel.json`, JSON.stringify(out, null, 1) + '\n'); console.log('travel: ' + (bad.join('. ') || 'updated')); if (bad.length) process.exitCode = 1;
 }
