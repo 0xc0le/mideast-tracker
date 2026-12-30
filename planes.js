@@ -8,7 +8,7 @@ const ROLES = [
 export const role = (t) => ROLES.find((r) => r[2].test(t || ''));
 export const summary = (L) => {
   const n = L.length, by = ROLES.map(([one, many, re]) => { const c = L.filter((p) => role(p.type)?.[0] === one).length; return c && `${c} ${c === 1 ? many.replace(/s$/, '') : many}`; }).filter(Boolean);
-  return n ? `${n} military aircraft broadcasting${by.length ? `, including ${by.join(', ').replace(/, ([^,]*)$/, by.length > 1 ? ' and $1' : ', $1')}` : ''}.` : 'No military aircraft are broadcasting here right now.';
+  return n ? `${n} military aircraft picked up${by.length ? `, including ${by.join(', ').replace(/, ([^,]*)$/, by.length > 1 ? ' and $1' : ', $1')}` : ''}.` : 'No military aircraft are being picked up here right now.';
 };
 // Outlines seen from above, nose up. The same drawings as on the Cuba map.
 const BODY = 'M0-12C.95-12 1.5-10.6 1.5-9V-3.7L11.3 3.1C11.7 3.4 11.9 3.8 11.9 4.3V5.4L1.5 2.3V7.5L4.7 9.9V11.3L0 10.1L-4.7 11.3V9.9L-1.5 7.5V2.3L-11.9 5.4V4.3C-11.9 3.8-11.7 3.4-11.3 3.1L-1.5-3.7V-9C-1.5-10.6-.95-12 0-12Z', pod = (x, y) => `M${x - .95} ${y}Q${x} ${y - 1} ${x + .95} ${y}V${y + 3.2}H${x - .95}Z`;

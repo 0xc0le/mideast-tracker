@@ -1,5 +1,5 @@
 import { DATA, H, LEVEL, time, day, status, stale, latest } from './status.js';
-import { setupMap } from './map.js?v=2';
+import { setupMap } from './map.js?v=3';
 const $ = (id) => document.getElementById(id), esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
 const link = (u, t) => /^https:/.test(u || '') ? `<a href="${esc(u)}">${t}</a>` : '';
 const PATH = { ok: 'M7 12.5l3.4 3.4L17 9', down: 'M12 7v10M7.5 12.5L12 17l4.5-4.5', stop: 'M8 8l8 8M16 8l-8 8', alert: 'M12 6.5v6.5M12 17.2v.01', q: 'M7 12h10' };

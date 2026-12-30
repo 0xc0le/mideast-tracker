@@ -1,6 +1,6 @@
 // The regional map: numbered fronts and recent attack sites. Drag, pinch or use the buttons; tap a marker for details.
 import { day, time, LEVEL, stale } from './status.js';
-import { about, follow, glyph, role, summary } from './planes.js?v=2';
+import { about, follow, glyph, role, summary } from './planes.js?v=3';
 const $ = (id) => document.getElementById(id), esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
 const LIMIT = [22, 9, 68, 44], FLAT = Math.cos(26 * Math.PI / 180);
 // name, lon, lat, widest view (degrees across) that still shows it, side of the point for the text (none: a country name without a dot)
