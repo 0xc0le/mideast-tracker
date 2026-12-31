@@ -1,16 +1,16 @@
 {
   "_help": "The headline (level, summary, url) is only about Iran against the US and Israel. Each front has its own level. calm: a ceasefire or quiet, no attacks in the past 7 days. tense: threats, build-up or isolated incidents, but no confirmed attack between the two sides in the past 7 days. attacks: limited or occasional attacks in the past 7 days, including at sea or on bases. war: for the headline, US or Israeli strikes on Iranian territory or Iranian strikes on Israel in the past 7 days; for a front, sustained strikes or ground fighting by both sides. checked is when all levels were last confirmed (UTC).",
-  "checked": "2026-12-30T18:37:00Z",
+  "checked": "2026-12-31T02:37:00Z",
   "level": "attacks",
-  "summary": "No strike on Iranian territory or on Israel has been reported in the past week, but attacks at sea continue. The June deal to end the war has stalled and the US blockade of Iran’s ports remains.",
-  "url": "https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait/?id=139085063",
+  "summary": "No strike on Iranian territory or on Israel has been reported in the past week, but attacks at sea continue. US media, citing unnamed officials, said on Dec 30 that President Trump is weighing new strikes and has not decided.",
+  "url": "https://axios.com/2026/12/30/trump-iran-meeting-national-security-team",
   "fronts": [
     {
       "id": "hormuz",
       "name": "Strait of Hormuz",
       "level": "attacks",
-      "summary": "Ships are being hit almost daily. A tanker was struck by a projectile overnight into Dec 30, the UK’s maritime agency says, with its crew safe. Two ships were hit near Oman on Dec 28, killing a sailor.",
-      "url": "https://gulfnews.com/world/mena/middle-east-war-iran-urges-cuba-to-resist-us-as-another-tanker-is-struck-in-strait-of-hormuz-1.500800076"
+      "summary": "Ships are being hit almost daily. Iran’s navy said on Dec 30 that six tankers had caught fire in 24 hours, blaming mines. The UK’s maritime agency said a projectile hit a vehicle carrier in the Gulf of Oman.",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines"
     },
     {
       "id": "lebanon",
@@ -23,8 +23,8 @@
       "id": "yemen",
       "name": "Yemen and Saudi Arabia",
       "level": "war",
-      "summary": "The Saudi-led coalition and the Iran-backed Houthis are trading attacks. The Houthi-run health ministry says Saudi airstrikes killed 12 people in Al Dalea on Dec 30 and 37 in Mokha on Dec 28.",
-      "url": "https://whbl.com/2026/12/30/saudi-airstrike-kills-12-people-in-yemen-houthi-health-ministry-says/"
+      "summary": "The Saudi-led coalition and the Houthis are trading attacks. The coalition said early on Dec 31 it shot down a missile aimed at the Riyadh region. The Houthis say a Saudi strike killed 12 people on Dec 30.",
+      "url": "https://www.iranintl.com/en/liveblog/202612267802"
     },
     {
       "id": "gaza",
