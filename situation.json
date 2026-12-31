@@ -1,9 +1,9 @@
 {
   "_help": "The headline (level, summary, url) is only about Iran against the US and Israel. Each front has its own level. calm: a ceasefire or quiet, no attacks in the past 7 days. tense: threats, build-up or isolated incidents, but no confirmed attack between the two sides in the past 7 days. attacks: limited or occasional attacks in the past 7 days, including at sea or on bases. war: for the headline, US or Israeli strikes on Iranian territory or Iranian strikes on Israel in the past 7 days; for a front, sustained strikes or ground fighting by both sides. checked is when all levels were last confirmed (UTC).",
-  "checked": "2026-12-31T02:37:00Z",
+  "checked": "2026-12-31T10:42:00Z",
   "level": "attacks",
-  "summary": "No strike on Iranian territory or on Israel has been reported in the past week, but attacks at sea continue. US media, citing unnamed officials, said on Dec 30 that President Trump is weighing new strikes and has not decided.",
-  "url": "https://axios.com/2026/12/30/trump-iran-meeting-national-security-team",
+  "summary": "No strike on Iranian territory or on Israel has been reported in the past week, but attacks at sea continue. President Trump met advisers on Dec 30 about renewed strikes; US media say he has not decided. Israel’s military is on high alert.",
+  "url": "https://www.iranintl.com/en/202612311624",
   "fronts": [
     {
       "id": "hormuz",
@@ -16,15 +16,15 @@
       "id": "lebanon",
       "name": "Israel and Hezbollah",
       "level": "attacks",
-      "summary": "Israel said on Dec 30 it hit a Hezbollah weapons shipment on a bus near Tripoli, a rare strike in the north. On Dec 26 it killed Hezbollah’s military chief near Beirut. The June ceasefire is under strain.",
-      "url": "https://www.thenationalnews.com/news/mena/2026/12/30/israel-strikes-hezbollah-weapons-shipment-in-rare-attack-on-north-lebanon/"
+      "summary": "Israel said on Dec 31 it hit a Hezbollah underground shaft in Zibqin, a day after striking a bus it said carried weapons. It killed the group’s military chief on Dec 26. The June ceasefire is under strain.",
+      "url": "https://www.timesofisrael.com/liveblog-december-31-2026/"
     },
     {
       "id": "yemen",
       "name": "Yemen and Saudi Arabia",
       "level": "war",
-      "summary": "The Saudi-led coalition and the Houthis are trading attacks. The coalition said early on Dec 31 it shot down a missile aimed at the Riyadh region. The Houthis say a Saudi strike killed 12 people on Dec 30.",
-      "url": "https://www.iranintl.com/en/liveblog/202612267802"
+      "summary": "The Saudi-led coalition said early on Dec 31 it shot down a missile aimed at the Riyadh region, hours after the Houthis threatened a tower there. The Houthis say a Saudi strike killed 12 people on Dec 30.",
+      "url": "https://thedefensepost.com/2026/12/31/saudi-houthi-missile-riyadh/"
     },
     {
       "id": "gaza",
@@ -37,8 +37,8 @@
       "id": "iraq",
       "name": "Iraq",
       "level": "tense",
-      "summary": "The government is breaking up units tied to Iran-backed militias. One of them, Kataib Hezbollah, has told Baghdad residents to move away from the US embassy.",
-      "url": "https://english.alarabiya.net/News/middle-east/2026/12/29/iraq-pm-orders-dismantling-of-iranbacked-brigade"
+      "summary": "The government said on Dec 30 it is absorbing the Iran-backed militia Kataib Hezbollah into state-run forces, with weapons under state control by June 30, 2027. The group has made no pledge to disarm.",
+      "url": "https://www.iranintl.com/en/202612311624"
     },
     {
       "id": "gulf",
