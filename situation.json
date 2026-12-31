@@ -1,22 +1,22 @@
 {
   "_help": "The headline (level, summary, url) is only about Iran against the US and Israel. Each front has its own level. calm: a ceasefire or quiet, no attacks in the past 7 days. tense: threats, build-up or isolated incidents, but no confirmed attack between the two sides in the past 7 days. attacks: limited or occasional attacks in the past 7 days, including at sea or on bases. war: for the headline, US or Israeli strikes on Iranian territory or Iranian strikes on Israel in the past 7 days; for a front, sustained strikes or ground fighting by both sides. checked is when all levels were last confirmed (UTC).",
-  "checked": "2026-12-31T10:42:00Z",
+  "checked": "2026-12-31T18:42:00Z",
   "level": "attacks",
-  "summary": "No strike on Iranian territory or on Israel has been reported in the past week, but attacks at sea continue. President Trump met advisers on Dec 30 about renewed strikes; US media say he has not decided. Israel’s military is on high alert.",
-  "url": "https://www.iranintl.com/en/202612311624",
+  "summary": "No strike on Iranian territory or on Israel has been reported in the past week, but attacks at sea continue. President Trump told Axios on Dec 31 he has not decided on new strikes. Iran’s army vows an immediate response to any attack.",
+  "url": "https://www.iranintl.com/en/liveblog/202612267802",
   "fronts": [
     {
       "id": "hormuz",
       "name": "Strait of Hormuz",
       "level": "attacks",
-      "summary": "Ships are being hit almost daily. Iran’s navy said on Dec 30 that six tankers had caught fire in 24 hours, blaming mines. The UK’s maritime agency said a projectile hit a vehicle carrier in the Gulf of Oman.",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines"
+      "summary": "Ships are hit almost daily. Iran’s army says seven tankers caught fire after hitting mines from late Dec 30; Reuters could not verify it. A projectile hit a vehicle carrier in the Gulf of Oman on Dec 30, the UK says.",
+      "url": "https://boereport.com/2026/12/31/iran-says-seven-tankers-caught-fire-after-hitting-naval-mines-in-hormuz/"
     },
     {
       "id": "lebanon",
       "name": "Israel and Hezbollah",
       "level": "attacks",
-      "summary": "Israel said on Dec 31 it hit a Hezbollah underground shaft in Zibqin, a day after striking a bus it said carried weapons. It killed the group’s military chief on Dec 26. The June ceasefire is under strain.",
+      "summary": "Israel says it destroyed a Hezbollah underground shaft in Zibqin and, on Dec 30, struck a bus it said carried weapons. It killed the group’s military chief on Dec 26. The June ceasefire is under strain.",
       "url": "https://www.timesofisrael.com/liveblog-december-31-2026/"
     },
     {
