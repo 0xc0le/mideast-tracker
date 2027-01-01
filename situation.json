@@ -1,9 +1,9 @@
 {
   "_help": "The headline (level, summary, url) is only about Iran against the US and Israel. Each front has its own level. calm: a ceasefire or quiet, no attacks in the past 7 days. tense: threats, build-up or isolated incidents, but no confirmed attack between the two sides in the past 7 days. attacks: limited or occasional attacks in the past 7 days, including at sea or on bases. war: for the headline, US or Israeli strikes on Iranian territory or Iranian strikes on Israel in the past 7 days; for a front, sustained strikes or ground fighting by both sides. checked is when all levels were last confirmed (UTC).",
-  "checked": "2027-01-01T02:37:00Z",
+  "checked": "2027-01-01T10:42:00Z",
   "level": "attacks",
-  "summary": "No strike on Iranian territory or on Israel has been reported in the past week, but attacks at sea continue. President Trump says nothing is imminent, the Times of Israel reported Jan 1. Iran’s army vows an immediate response to any attack.",
-  "url": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes",
+  "summary": "No strike on Iranian territory or on Israel has been confirmed in the past week, but attacks at sea continue. President Trump said on Dec 31 that Iran is misbehaving but that renewed US attacks are not imminent.",
+  "url": "https://gulfnews.com/world/mena/middle-east-war-trump-says-iran-misbehaving-as-tehran-turns-locked-and-loaded-threat-on-us-tanker-explosion-off-oman-1.500802199",
   "fronts": [
     {
       "id": "hormuz",
@@ -23,15 +23,15 @@
       "id": "yemen",
       "name": "Yemen and Saudi Arabia",
       "level": "war",
-      "summary": "The Saudi-led coalition said on Dec 31 it cleared 26 mines laid by the Houthis in the southern Red Sea and shot down a missile aimed at the Riyadh region. The Houthis say a Saudi strike killed 12 people on Dec 30.",
-      "url": "https://cyprus-mail.com/2026/12/31/saudi-led-coalition-says-yemens-houthis-have-begun-laying-naval-mines-in-southern-red-sea"
+      "summary": "The Saudi-led coalition says it intercepted a Houthi cruise missile aimed at the Riyadh region and a bomb-laden boat on Dec 31. The Houthis blame Saudi Arabia for a strike on al-Salif port that they say killed six.",
+      "url": "https://www.wsls.com/news/world/2027/01/01/israeli-strikes-kill-14-palestinians-and-other-mideast-news/"
     },
     {
       "id": "gaza",
       "name": "Gaza",
       "level": "attacks",
-      "summary": "A ceasefire has been in place since October 2025, but people are still being killed. Gaza’s Health Ministry counts 1,851 Palestinian deaths since it began.",
-      "url": "https://www.wsls.com/news/world/2026/12/29/10-year-old-palestinian-girl-killed-by-gunfire-in-gaza-and-other-mideast-news/"
+      "summary": "Israeli strikes killed at least 14 people on Jan 1, health officials say; Israel says it targeted Hamas militants. Gaza’s Health Ministry counts more than 1,800 deaths since the October 2025 ceasefire.",
+      "url": "https://www.wsls.com/news/world/2027/01/01/israeli-strikes-kill-14-palestinians-and-other-mideast-news/"
     },
     {
       "id": "iraq",
@@ -44,8 +44,8 @@
       "id": "gulf",
       "name": "Gulf states",
       "level": "attacks",
-      "summary": "Kuwait says drones launched from Iraq attacked it on Dec 24. Kataib Hezbollah says it was targeting a US base there.",
-      "url": "https://www.arabnews.com/middle-east/drone-attacks-on-kuwait-were-launched-from-iraq-says-foreign-ministry-3017771"
+      "summary": "The UK’s maritime agency says projectiles hit a vehicle carrier off Fujairah, UAE, on Dec 30 and a tanker off Sohar, Oman, overnight into Jan 1. No casualties were reported on the tanker.",
+      "url": "https://www.deccanherald.com/world/west-asia/tanker-reports-explosion-off-omans-sohar-ukmto-says-4274031"
     }
   ],
   "advisories": {
