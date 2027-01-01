@@ -1,6 +1,6 @@
 {
   "_help": "The headline (level, summary, url) is only about Iran against the US and Israel. Each front has its own level. calm: a ceasefire or quiet, no attacks in the past 7 days. tense: threats, build-up or isolated incidents, but no confirmed attack between the two sides in the past 7 days. attacks: limited or occasional attacks in the past 7 days, including at sea or on bases. war: for the headline, US or Israeli strikes on Iranian territory or Iranian strikes on Israel in the past 7 days; for a front, sustained strikes or ground fighting by both sides. checked is when all levels were last confirmed (UTC).",
-  "checked": "2027-01-01T10:42:00Z",
+  "checked": "2027-01-01T18:42:00Z",
   "level": "attacks",
   "summary": "No strike on Iranian territory or on Israel has been confirmed in the past week, but attacks at sea continue. President Trump said on Dec 31 that Iran is misbehaving but that renewed US attacks are not imminent.",
   "url": "https://gulfnews.com/world/mena/middle-east-war-trump-says-iran-misbehaving-as-tehran-turns-locked-and-loaded-threat-on-us-tanker-explosion-off-oman-1.500802199",
@@ -9,8 +9,8 @@
       "id": "hormuz",
       "name": "Strait of Hormuz",
       "level": "attacks",
-      "summary": "India says a projectile struck the tanker Al Faya on Dec 31, leaving three crew missing. Iran’s army says seven tankers caught fire after hitting mines from late Dec 30; Reuters could not verify it.",
-      "url": "https://www.deccanherald.com/world/west-asia/two-indian-seafarers-missing-after-oil-tanker-attacked-in-strait-of-hormuz-4273910"
+      "summary": "India says a projectile struck the tanker Al Faya on Dec 31, leaving three crew missing. Iran’s military said on Jan 1 that four more tankers caught fire after hitting mines, which is not independently confirmed.",
+      "url": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes"
     },
     {
       "id": "lebanon",
