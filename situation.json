@@ -1,6 +1,6 @@
 {
   "_help": "The headline (level, summary, url) is only about Iran against the US and Israel. Each front has its own level. calm: a ceasefire or quiet, no attacks in the past 7 days. tense: threats, build-up or isolated incidents, but no confirmed attack between the two sides in the past 7 days. attacks: limited or occasional attacks in the past 7 days, including at sea or on bases. war: for the headline, US or Israeli strikes on Iranian territory or Iranian strikes on Israel in the past 7 days; for a front, sustained strikes or ground fighting by both sides. checked is when all levels were last confirmed (UTC).",
-  "checked": "2027-01-02T15:42:58Z",
+  "checked": "2027-01-02T16:42:44Z",
   "level": "war",
   "summary": "The US and Israel resumed major strikes on Iran on Jan 2; Iran says more than 160 people were killed. Iran fired missiles at Israel and Gulf states. Israel says it targeted the supreme leader; Iranian officials say he is alive.",
   "url": "https://www.france24.com/en/middle-east/20270102-live-the-us-and-israel-strike-iran-with-mother-of-all-bombs-tehran-responds",
@@ -9,15 +9,15 @@
       "id": "hormuz",
       "name": "Strait of Hormuz",
       "level": "attacks",
-      "summary": "Iran threatens to strike Gulf oil terminals that load tankers after 5 PM Tehran time on Jan 2. Reuters says major regional ports told ships to leave. Bloomberg says the US suspended security support for ships.",
-      "url": "https://www.gmanetwork.com/news/topstories/world/1014396/trump-restarts-iran-war-with-massive-strikes-says-leader-may-have-been-killed/story/"
+      "summary": "Iran’s foreign minister said on Jan 2 that the strait is closed. The Revolutionary Guard ordered tankers 20 nautical miles away from Gulf ports. Bloomberg says the US suspended security support for ships.",
+      "url": "https://www.garoweonline.com/en/live/live-us-israel-war-on-iran-latest-updates"
     },
     {
       "id": "lebanon",
       "name": "Israel and Hezbollah",
       "level": "attacks",
-      "summary": "Israel warned on Jan 2 of a severe response to any attack from Lebanon. Hezbollah condemned the strikes on Iran without threatening to act. Israel killed the group’s military chief on Dec 26.",
-      "url": "https://pakobserver.net/us-iran-attacks-live-updates-january-2-2026/"
+      "summary": "Lebanon’s president and prime minister said on Jan 2 the country must stay out of the war. Hezbollah condemned the strikes on Iran but did not say if it would join. Israel killed its military chief on Dec 26.",
+      "url": "https://cyprus-mail.com/2027/01/02/lebanese-officials-say-country-should-avoid-new-war-in-message-meant-for-hezbollah"
     },
     {
       "id": "yemen",
