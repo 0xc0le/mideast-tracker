@@ -1,6 +1,6 @@
 {
- "checked": "2027-01-01T23:05:12.893Z",
- "published": "2027-01-01T23:04:01.000Z",
+ "checked": "2027-01-02T00:05:13.349Z",
+ "published": "2027-01-02T00:04:02.000Z",
  "places": {
   "United Arab Emirates": {
    "level": 3,
@@ -39,14 +39,14 @@
    "staff": "none found"
   },
   "Bahrain": {
-   "level": 3,
-   "issued": "2026-10-23",
+   "level": 4,
+   "issued": "2027-01-01",
    "reason": "Terrorism and armed conflict",
    "staff": "none found"
   },
   "Jordan": {
-   "level": 3,
-   "issued": "2026-10-23",
+   "level": 4,
+   "issued": "2027-01-01",
    "reason": "Terrorism and armed conflict",
    "staff": "none found"
   },
