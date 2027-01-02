@@ -1,9 +1,9 @@
 {
   "_help": "The headline (level, summary, url) is only about Iran against the US and Israel. Each front has its own level. calm: a ceasefire or quiet, no attacks in the past 7 days. tense: threats, build-up or isolated incidents, but no confirmed attack between the two sides in the past 7 days. attacks: limited or occasional attacks in the past 7 days, including at sea or on bases. war: for the headline, US or Israeli strikes on Iranian territory or Iranian strikes on Israel in the past 7 days; for a front, sustained strikes or ground fighting by both sides. checked is when all levels were last confirmed (UTC).",
-  "checked": "2027-01-02T04:42:00Z",
+  "checked": "2027-01-02T05:42:00Z",
   "level": "war",
-  "summary": "The US and Israel began a joint offensive on Iran on Jan 2, and Iran fired missiles at Israel. Iranian state media say the Fordow nuclear site was hit and official Saeed Jalili was killed. The supreme leader’s fate is unclear.",
-  "url": "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110",
+  "summary": "The US and Israel began a joint offensive on Iran on Jan 2, and Iran fired missiles at Israel. President Trump says the supreme leader may have been killed; this is unconfirmed. Iranian state media say official Saeed Jalili was killed.",
+  "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
   "fronts": [
     {
       "id": "hormuz",
