@@ -2,8 +2,8 @@
   "_help": "The headline (level, summary, url) is only about Iran against the US and Israel. Each front has its own level. calm: a ceasefire or quiet, no attacks in the past 7 days. tense: threats, build-up or isolated incidents, but no confirmed attack between the two sides in the past 7 days. attacks: limited or occasional attacks in the past 7 days, including at sea or on bases. war: for the headline, US or Israeli strikes on Iranian territory or Iranian strikes on Israel in the past 7 days; for a front, sustained strikes or ground fighting by both sides. checked is when all levels were last confirmed (UTC).",
   "checked": "2027-01-02T00:42:00Z",
   "level": "war",
-  "summary": "The US and Israel began a joint offensive against Iran on the evening of Jan 1, ET. Iran has fired repeated missile barrages at Israel, setting off sirens across the country. Israel has closed its airspace.",
-  "url": "https://www.ynetnews.com/article/rjh5xpsmml",
+  "summary": "The US and Israel began a joint offensive on Iran on the evening of Jan 1, ET, and Iran has fired missile barrages at Israel. Reuters sources say senior leaders were targeted; Supreme Leader Mojtaba Khamenei’s fate is unclear.",
+  "url": "https://wkzo.com/2027/01/01/us-israel-attacks-raise-question-over-fate-of-irans-new-supreme-leader/",
   "fronts": [
     {
       "id": "hormuz",
@@ -44,8 +44,8 @@
       "id": "gulf",
       "name": "Gulf states",
       "level": "attacks",
-      "summary": "The UAE says its air defenses responded to a missile threat early on Jan 2; an all-clear followed within minutes and no origin was given. The UK maritime agency says a tanker was hit off Oman overnight into Jan 1.",
-      "url": "https://gulfbusiness.com/en/2027/uae/uae-issues-missile-threat-alert-gives-all-clear-minutes-later-as-us-and-israel-strike-iran/"
+      "summary": "Saudi Arabia says it intercepted five Iranian ballistic missiles aimed at Al-Kharj, southeast of Riyadh, early on Jan 2. Kuwait’s military says its air defenses responded to Iranian missiles, and the UAE issued alerts.",
+      "url": "https://gulfnews.com/world/gulf/iran-fires-missiles-at-saudi-arabia-kuwait-and-israel-as-uae-issues-alerts-1.500802968"
     }
   ],
   "advisories": {
