@@ -1,9 +1,9 @@
 {
   "_help": "The headline (level, summary, url) is only about Iran against the US and Israel. Each front has its own level. calm: a ceasefire or quiet, no attacks in the past 7 days. tense: threats, build-up or isolated incidents, but no confirmed attack between the two sides in the past 7 days. attacks: limited or occasional attacks in the past 7 days, including at sea or on bases. war: for the headline, US or Israeli strikes on Iranian territory or Iranian strikes on Israel in the past 7 days; for a front, sustained strikes or ground fighting by both sides. checked is when all levels were last confirmed (UTC).",
-  "checked": "2027-01-02T17:42:54Z",
+  "checked": "2027-01-02T18:37:57Z",
   "level": "war",
-  "summary": "The US and Israel resumed major strikes on Iran on Jan 2; Iran says over 160 people were killed. Iran fired at Israel and Gulf states. Israel says it struck the supreme leader and is checking the result; Iran says he is alive.",
-  "url": "https://www.france24.com/en/middle-east/20270102-live-the-us-and-israel-strike-iran-with-mother-of-all-bombs-tehran-responds",
+  "summary": "The US and Israel resumed major strikes on Iran on Jan 2 and say they killed Supreme Leader Mojtaba Khamenei; Iranian officials say he is alive. Iran reports over 160 people killed. It has fired at Israel and Gulf states.",
+  "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
   "fronts": [
     {
       "id": "hormuz",
