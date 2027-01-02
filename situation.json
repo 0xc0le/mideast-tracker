@@ -1,9 +1,9 @@
 {
   "_help": "The headline (level, summary, url) is only about Iran against the US and Israel. Each front has its own level. calm: a ceasefire or quiet, no attacks in the past 7 days. tense: threats, build-up or isolated incidents, but no confirmed attack between the two sides in the past 7 days. attacks: limited or occasional attacks in the past 7 days, including at sea or on bases. war: for the headline, US or Israeli strikes on Iranian territory or Iranian strikes on Israel in the past 7 days; for a front, sustained strikes or ground fighting by both sides. checked is when all levels were last confirmed (UTC).",
-  "checked": "2027-01-02T13:43:02Z",
+  "checked": "2027-01-02T14:42:48Z",
   "level": "war",
-  "summary": "The US and Israel resumed major strikes on Iran on Jan 2; Iran says at least 97 people were killed. Iran fired missiles at Israel and Gulf states. Israel says it targeted the supreme leader; Iran’s IRGC chief says he is alive.",
-  "url": "https://www.newsnationnow.com/politics/live-updates-mother-of-all-bombs-used-in-new-iran-strikes/",
+  "summary": "The US and Israel resumed major strikes on Iran on Jan 2; Iran says more than 160 people were killed. Iran fired missiles at Israel and Gulf states. Israel says it targeted the supreme leader; Iranian officials say he is alive.",
+  "url": "https://www.france24.com/en/middle-east/20270102-live-the-us-and-israel-strike-iran-with-mother-of-all-bombs-tehran-responds",
   "fronts": [
     {
       "id": "hormuz",
@@ -16,8 +16,8 @@
       "id": "lebanon",
       "name": "Israel and Hezbollah",
       "level": "attacks",
-      "summary": "An Israeli military official warned on Jan 2 of a severe response to any attack from Lebanon. Israel killed Hezbollah’s military chief on Dec 26 and on Dec 30 struck a bus it said carried weapons.",
-      "url": "https://www.freemalaysiatoday.com/category/world/2027/01/02/israel-warns-of-severe-response-to-any-hezbollah-attack-from-lebanon"
+      "summary": "Israel warned on Jan 2 of a severe response to any attack from Lebanon. Hezbollah condemned the strikes on Iran without threatening to act. Israel killed the group’s military chief on Dec 26.",
+      "url": "https://pakobserver.net/us-iran-attacks-live-updates-january-2-2026/"
     },
     {
       "id": "yemen",
@@ -37,8 +37,8 @@
       "id": "iraq",
       "name": "Iraq",
       "level": "attacks",
-      "summary": "Iraq’s military says an airstrike on an Anbar army base killed two soldiers on Jan 2, without saying who was responsible. The state-run Popular Mobilization Forces say strikes on their sites killed at least 10.",
-      "url": "https://battlefordsnow.com/2027/01/02/the-us-embassy-in-the-saudi-capital-is-on-fire-after-being-struck-in-attack-2-officials-say/"
+      "summary": "Strikes across Iraq on Jan 2 killed at least 42 people and wounded 165, Iraqi officials say. Sites of the state-run Popular Mobilization Forces and an army base were hit. No one has claimed responsibility.",
+      "url": "https://en.964media.com/58093/"
     },
     {
       "id": "gulf",
