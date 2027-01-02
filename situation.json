@@ -1,6 +1,6 @@
 {
   "_help": "The headline (level, summary, url) is only about Iran against the US and Israel. Each front has its own level. calm: a ceasefire or quiet, no attacks in the past 7 days. tense: threats, build-up or isolated incidents, but no confirmed attack between the two sides in the past 7 days. attacks: limited or occasional attacks in the past 7 days, including at sea or on bases. war: for the headline, US or Israeli strikes on Iranian territory or Iranian strikes on Israel in the past 7 days; for a front, sustained strikes or ground fighting by both sides. checked is when all levels were last confirmed (UTC).",
-  "checked": "2027-01-02T14:42:48Z",
+  "checked": "2027-01-02T15:42:58Z",
   "level": "war",
   "summary": "The US and Israel resumed major strikes on Iran on Jan 2; Iran says more than 160 people were killed. Iran fired missiles at Israel and Gulf states. Israel says it targeted the supreme leader; Iranian officials say he is alive.",
   "url": "https://www.france24.com/en/middle-east/20270102-live-the-us-and-israel-strike-iran-with-mother-of-all-bombs-tehran-responds",
@@ -9,8 +9,8 @@
       "id": "hormuz",
       "name": "Strait of Hormuz",
       "level": "attacks",
-      "summary": "Iran set a ban on tankers docking at Gulf oil terminals from 5 PM Tehran time on Jan 2. Bloomberg reports the US military suspended security support for ships in the strait. Qatar halted two energy ports.",
-      "url": "https://www.iranintl.com/en/liveblog/202701023937"
+      "summary": "Iran threatens to strike Gulf oil terminals that load tankers after 5 PM Tehran time on Jan 2. Reuters says major regional ports told ships to leave. Bloomberg says the US suspended security support for ships.",
+      "url": "https://www.gmanetwork.com/news/topstories/world/1014396/trump-restarts-iran-war-with-massive-strikes-says-leader-may-have-been-killed/story/"
     },
     {
       "id": "lebanon",
