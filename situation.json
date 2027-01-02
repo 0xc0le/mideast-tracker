@@ -1,16 +1,16 @@
 {
   "_help": "The headline (level, summary, url) is only about Iran against the US and Israel. Each front has its own level. calm: a ceasefire or quiet, no attacks in the past 7 days. tense: threats, build-up or isolated incidents, but no confirmed attack between the two sides in the past 7 days. attacks: limited or occasional attacks in the past 7 days, including at sea or on bases. war: for the headline, US or Israeli strikes on Iranian territory or Iranian strikes on Israel in the past 7 days; for a front, sustained strikes or ground fighting by both sides. checked is when all levels were last confirmed (UTC).",
-  "checked": "2027-01-02T10:38:20Z",
+  "checked": "2027-01-02T11:42:50Z",
   "level": "war",
-  "summary": "The US and Israel resumed major strikes on Iran on Jan 2, and Iran fired missiles at Israel and Gulf states. Israel says it targeted the supreme leader; his fate is unclear. Iranian state media report at least 37 killed.",
+  "summary": "The US and Israel resumed major strikes on Iran on Jan 2, with Israel saying it hit the Natanz nuclear site. Iran fired missiles at Israel and Gulf states. Israel says it targeted Iran’s supreme leader; his fate is unconfirmed.",
   "url": "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110",
   "fronts": [
     {
       "id": "hormuz",
       "name": "Strait of Hormuz",
       "level": "attacks",
-      "summary": "Iran’s Revolutionary Guard says it will bar oil tankers from docking at Gulf and Gulf of Oman terminals from 5 PM Tehran time on Jan 2. The US military says it bombed a Guard-used island in the strait that day.",
-      "url": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far"
+      "summary": "Iran’s Revolutionary Guard says it will bar tankers from Gulf and Gulf of Oman terminals from 5 PM Tehran time on Jan 2. QatarEnergy suspended operations at Ras Laffan and Mesaieed ports that day, citing a threat.",
+      "url": "https://www.thenews.com.pk/latest/1429961-qatarenergy-suspends-operations-at-two-key-energy-ports-amid-middle-east-turmoil"
     },
     {
       "id": "lebanon",
@@ -44,7 +44,7 @@
       "id": "gulf",
       "name": "Gulf states",
       "level": "attacks",
-      "summary": "The US Embassy in Riyadh was hit and caught fire on Jan 2, AP reports, citing US officials. The UAE says debris from interceptions killed one person and injured 13. Iran says it is targeting US forces in the region.",
+      "summary": "Kuwait says debris from intercepted Iranian missiles and drones killed three people on Jan 2; the UAE reports one killed by debris in Dubai. AP says the US Embassy in Riyadh was hit and caught fire.",
       "url": "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110"
     }
   ],
