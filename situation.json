@@ -1,9 +1,9 @@
 {
   "_help": "The headline (level, summary, url) is only about Iran against the US and Israel. Each front has its own level. calm: a ceasefire or quiet, no attacks in the past 7 days. tense: threats, build-up or isolated incidents, but no confirmed attack between the two sides in the past 7 days. attacks: limited or occasional attacks in the past 7 days, including at sea or on bases. war: for the headline, US or Israeli strikes on Iranian territory or Iranian strikes on Israel in the past 7 days; for a front, sustained strikes or ground fighting by both sides. checked is when all levels were last confirmed (UTC).",
-  "checked": "2027-01-01T18:42:00Z",
-  "level": "attacks",
-  "summary": "No strike on Iranian territory or on Israel has been confirmed in the past week, but attacks at sea continue. President Trump said on Dec 31 that Iran is misbehaving but that renewed US attacks are not imminent.",
-  "url": "https://gulfnews.com/world/mena/middle-east-war-trump-says-iran-misbehaving-as-tehran-turns-locked-and-loaded-threat-on-us-tanker-explosion-off-oman-1.500802199",
+  "checked": "2027-01-02T00:23:00Z",
+  "level": "war",
+  "summary": "The US and Israel launched new strikes on Iran on the evening of Jan 1, ET. President Trump and the Israeli military confirmed them. Iran is firing ballistic missiles at Israel, which says it is working to intercept them.",
+  "url": "https://www.stlpr.org/npr/2027-01-01/the-u-s-and-israel-have-launched-new-strikes-against-iran",
   "fronts": [
     {
       "id": "hormuz",
