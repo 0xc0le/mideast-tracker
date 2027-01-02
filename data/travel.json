@@ -1,16 +1,16 @@
 {
- "checked": "2027-01-02T00:05:13.349Z",
- "published": "2027-01-02T00:04:02.000Z",
+ "checked": "2027-01-02T01:05:11.816Z",
+ "published": "2027-01-02T01:04:01.000Z",
  "places": {
   "United Arab Emirates": {
-   "level": 3,
-   "issued": "2026-12-21",
+   "level": 4,
+   "issued": "2027-01-01",
    "reason": "Terrorism and armed conflict",
    "staff": "none found"
   },
   "Oman": {
-   "level": 3,
-   "issued": "2026-12-11",
+   "level": 4,
+   "issued": "2027-01-01",
    "reason": "Armed conflict and terrorism",
    "staff": "none found"
   },
@@ -57,15 +57,15 @@
    "staff": "none found"
   },
   "Saudi Arabia": {
-   "level": 3,
-   "issued": "2026-10-23",
+   "level": 4,
+   "issued": "2027-01-01",
    "reason": "Drone and missile targeting of American interests by Iran and the Iranian-supported Houthis, armed conflict, terrorism, exit bans, and local laws regarding social media activity",
    "staff": "ordered departure"
   },
   "Kuwait": {
-   "level": 3,
-   "issued": "2026-10-23",
-   "reason": "Threat of armed conflict, landmines, and crime",
+   "level": 4,
+   "issued": "2027-01-01",
+   "reason": "Armed conflict, landmines, and crime",
    "staff": "none found"
   },
   "Iraq": {
@@ -75,8 +75,8 @@
    "staff": "none found"
   },
   "Qatar": {
-   "level": 3,
-   "issued": "2026-10-23",
+   "level": 4,
+   "issued": "2027-01-01",
    "reason": "Armed conflict",
    "staff": "none found"
   },
